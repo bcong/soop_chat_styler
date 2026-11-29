@@ -56,7 +56,8 @@
 .VisibilityLayer {
     position: fixed;
     inset: 0;
-    z-index: 2147483647;
+    // 플레이어(101)보다 위, SOOP 헤더·메뉴·방송 미리보기(1501~1510)보다 아래
+    z-index: 1000;
     pointer-events: none;
 }
 

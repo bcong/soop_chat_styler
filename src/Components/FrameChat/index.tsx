@@ -353,8 +353,11 @@ const FrameChat = observer((props: Props) => {
                                 isRightAligned ? styles.RightAligned : false,
                             )}
                             aria-hidden="true">
-                            {isChatVisible && <span className={styles.Spacer} />}
-                            <span className={styles.Spacer} />
+                            {/* SOOP 스타일이 플레이어 안 div·span 글자 크기를 12px로 덮어써서 버튼과 크기가 달라지므로 직접 지정 */}
+                            {isChatVisible && (
+                                <span className={styles.Spacer} style={{ fontSize: `${frameFontSize}px` }} />
+                            )}
+                            <span className={styles.Spacer} style={{ fontSize: `${frameFontSize}px` }} />
                         </div>
                     ) : (
                         visibilityToggle

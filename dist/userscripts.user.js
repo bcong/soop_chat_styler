@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         SOOP (숲) - 채팅 스타일러
 // @namespace    https://github.com/bcong
-// @version      20261129192103
+// @version      20261130022254
 // @author       비콩
 // @description  새로운 채팅 환경
 // @license      MIT
@@ -373,22 +373,22 @@ img {
   color: #fff;
   font-weight: 600;
 }
-._Controls_1qs8j_1 {
+._Controls_18kqw_1 {
   display: flex;
   gap: 4px;
   align-self: flex-start;
   transition: opacity 0.15s;
 }
-._Controls_1qs8j_1._RightAligned_1qs8j_7 {
+._Controls_18kqw_1._RightAligned_18kqw_7 {
   align-self: flex-end;
 }
-._Spacer_1qs8j_10 {
+._Spacer_18kqw_10 {
   display: block;
   flex: none;
   width: 2em;
   height: 2em;
 }
-._VisibilityToggle_1qs8j_16 {
+._VisibilityToggle_18kqw_16 {
   display: flex;
   flex: none;
   font-size: inherit;
@@ -404,113 +404,113 @@ img {
   cursor: pointer;
   transition: opacity 0.15s;
 }
-._VisibilityToggle_1qs8j_16 svg {
+._VisibilityToggle_18kqw_16 svg {
   width: 1.25em;
   height: 1.25em;
 }
-._VisibilityToggle_1qs8j_16:focus-visible {
+._VisibilityToggle_18kqw_16:focus-visible {
   opacity: 1;
   pointer-events: auto;
 }
-._VisibilityToggleHidden_1qs8j_40 {
+._VisibilityToggleHidden_18kqw_40 {
   opacity: 0;
   pointer-events: none;
 }
-._VisibilityToggleAnchor_1qs8j_44 {
+._VisibilityToggleAnchor_18kqw_44 {
   visibility: hidden;
   pointer-events: none;
 }
-._VisibilityLayer_1qs8j_48 {
+._VisibilityLayer_18kqw_48 {
   position: fixed;
   inset: 0;
-  z-index: 2147483647;
+  z-index: 1000;
   pointer-events: none;
 }
-._VisibilityTogglePortal_1qs8j_54 {
+._VisibilityTogglePortal_18kqw_54 {
   position: absolute;
   pointer-events: auto;
 }
-._FrameChat_1qs8j_58 {
+._FrameChat_18kqw_58 {
   z-index: 10000;
   display: flex;
   flex-direction: column;
   position: absolute;
   gap: 4px;
 }
-._FrameChat_1qs8j_58._LeftTop_1qs8j_65 {
+._FrameChat_18kqw_58._LeftTop_18kqw_65 {
   top: 0;
 }
-._FrameChat_1qs8j_58._LeftBottom_1qs8j_68 {
+._FrameChat_18kqw_58._LeftBottom_18kqw_68 {
   bottom: 0;
 }
-._FrameChat_1qs8j_58._RightTop_1qs8j_71 {
+._FrameChat_18kqw_58._RightTop_18kqw_71 {
   right: 0;
   top: 0;
 }
-._FrameChat_1qs8j_58._RightBottom_1qs8j_75 {
+._FrameChat_18kqw_58._RightBottom_18kqw_75 {
   right: 0;
   bottom: 0;
 }
-._FrameChat_1qs8j_58._RightAligned_1qs8j_7 {
+._FrameChat_18kqw_58._RightAligned_18kqw_7 {
   align-items: flex-end;
 }
-._FrameChat_1qs8j_58._TopAligned_1qs8j_82 > ._Controls_1qs8j_1 {
+._FrameChat_18kqw_58._TopAligned_18kqw_82 > ._Controls_18kqw_1 {
   order: 1;
 }
-._FrameChat_1qs8j_58._RightAligned_1qs8j_7 ._Chat_1qs8j_85 {
+._FrameChat_18kqw_58._RightAligned_18kqw_7 ._Chat_18kqw_85 {
   justify-content: flex-end;
 }
-._FrameChat_1qs8j_58._RightAligned_1qs8j_7 ._Chat_1qs8j_85 ._MessageContainer_1qs8j_88 {
+._FrameChat_18kqw_58._RightAligned_18kqw_7 ._Chat_18kqw_85 ._MessageContainer_18kqw_88 {
   text-align: right;
 }
-._FrameChat_1qs8j_58._Hidden_1qs8j_91 {
+._FrameChat_18kqw_58._Hidden_18kqw_91 {
   box-sizing: border-box;
   width: 2em;
   height: 2em;
   padding: 0;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85 {
+._FrameChat_18kqw_58 ._Chat_18kqw_85 {
   display: flex;
   position: relative;
   z-index: 1;
   text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85._Sorted_1qs8j_103 ._MessageContainer_1qs8j_88 {
+._FrameChat_18kqw_58 ._Chat_18kqw_85._Sorted_18kqw_103 ._MessageContainer_18kqw_88 {
   display: flex;
   flex-direction: row;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85._Sorted_1qs8j_103 ._MessageContainer_1qs8j_88 ._Username_1qs8j_107 {
+._FrameChat_18kqw_58 ._Chat_18kqw_85._Sorted_18kqw_103 ._MessageContainer_18kqw_88 ._Username_18kqw_107 {
   width: 126px;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85._Sorted_1qs8j_103 ._MessageContainer_1qs8j_88 ._Message_1qs8j_88 {
+._FrameChat_18kqw_58 ._Chat_18kqw_85._Sorted_18kqw_103 ._MessageContainer_18kqw_88 ._Message_18kqw_88 {
   flex: 1;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85 ._MessageContainer_1qs8j_88 {
+._FrameChat_18kqw_58 ._Chat_18kqw_85 ._MessageContainer_18kqw_88 {
   padding: 2px 8px;
   border-radius: 8px;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85 ._MessageContainer_1qs8j_88 ._Username_1qs8j_107 {
+._FrameChat_18kqw_58 ._Chat_18kqw_85 ._MessageContainer_18kqw_88 ._Username_18kqw_107 {
   display: inline-block;
   word-break: break-all;
   white-space: nowrap;
   margin-right: 8px;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85 ._MessageContainer_1qs8j_88 ._Username_1qs8j_107 p {
+._FrameChat_18kqw_58 ._Chat_18kqw_85 ._MessageContainer_18kqw_88 ._Username_18kqw_107 p {
   display: inline;
   vertical-align: top;
   font-weight: 700;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85 ._MessageContainer_1qs8j_88 ._Message_1qs8j_88 {
+._FrameChat_18kqw_58 ._Chat_18kqw_85 ._MessageContainer_18kqw_88 ._Message_18kqw_88 {
   display: inline;
   word-break: break-all;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85 ._MessageContainer_1qs8j_88 ._Message_1qs8j_88 p {
+._FrameChat_18kqw_58 ._Chat_18kqw_85 ._MessageContainer_18kqw_88 ._Message_18kqw_88 p {
   display: inline;
   vertical-align: top;
   font-weight: 500;
   color: #f6f9ff;
 }
-._FrameChat_1qs8j_58 ._Chat_1qs8j_85._Background_1qs8j_138 ._MessageContainer_1qs8j_88 {
+._FrameChat_18kqw_58 ._Chat_18kqw_85._Background_18kqw_138 ._MessageContainer_18kqw_88 {
   padding: 4px 8px;
 }
 ._OverlayChat_czw16_1 {
@@ -12914,7 +12914,7 @@ img {
               /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: styles$7.Content, children: /* @__PURE__ */ jsxRuntimeExports.jsx(Setting, {}) }),
               /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: styles$7.Footer, children: [
                 "빌드 버전: ",
-                "20261129192103"
+                "20261130022254"
               ] })
             ]
           }
@@ -12922,27 +12922,27 @@ img {
         document.body
       );
     };
-    const Controls$1 = "_Controls_1qs8j_1";
-    const RightAligned$1 = "_RightAligned_1qs8j_7";
-    const Spacer = "_Spacer_1qs8j_10";
-    const VisibilityToggle$1 = "_VisibilityToggle_1qs8j_16";
-    const VisibilityToggleHidden$1 = "_VisibilityToggleHidden_1qs8j_40";
-    const VisibilityToggleAnchor = "_VisibilityToggleAnchor_1qs8j_44";
-    const VisibilityLayer = "_VisibilityLayer_1qs8j_48";
-    const VisibilityTogglePortal = "_VisibilityTogglePortal_1qs8j_54";
-    const FrameChat$1 = "_FrameChat_1qs8j_58";
-    const LeftTop = "_LeftTop_1qs8j_65";
-    const LeftBottom = "_LeftBottom_1qs8j_68";
-    const RightTop = "_RightTop_1qs8j_71";
-    const RightBottom = "_RightBottom_1qs8j_75";
-    const TopAligned = "_TopAligned_1qs8j_82";
-    const Chat$2 = "_Chat_1qs8j_85";
-    const MessageContainer$1 = "_MessageContainer_1qs8j_88";
-    const Hidden$1 = "_Hidden_1qs8j_91";
-    const Sorted$1 = "_Sorted_1qs8j_103";
-    const Username$1 = "_Username_1qs8j_107";
-    const Message$1 = "_Message_1qs8j_88";
-    const Background$1 = "_Background_1qs8j_138";
+    const Controls$1 = "_Controls_18kqw_1";
+    const RightAligned$1 = "_RightAligned_18kqw_7";
+    const Spacer = "_Spacer_18kqw_10";
+    const VisibilityToggle$1 = "_VisibilityToggle_18kqw_16";
+    const VisibilityToggleHidden$1 = "_VisibilityToggleHidden_18kqw_40";
+    const VisibilityToggleAnchor = "_VisibilityToggleAnchor_18kqw_44";
+    const VisibilityLayer = "_VisibilityLayer_18kqw_48";
+    const VisibilityTogglePortal = "_VisibilityTogglePortal_18kqw_54";
+    const FrameChat$1 = "_FrameChat_18kqw_58";
+    const LeftTop = "_LeftTop_18kqw_65";
+    const LeftBottom = "_LeftBottom_18kqw_68";
+    const RightTop = "_RightTop_18kqw_71";
+    const RightBottom = "_RightBottom_18kqw_75";
+    const TopAligned = "_TopAligned_18kqw_82";
+    const Chat$2 = "_Chat_18kqw_85";
+    const MessageContainer$1 = "_MessageContainer_18kqw_88";
+    const Hidden$1 = "_Hidden_18kqw_91";
+    const Sorted$1 = "_Sorted_18kqw_103";
+    const Username$1 = "_Username_18kqw_107";
+    const Message$1 = "_Message_18kqw_88";
+    const Background$1 = "_Background_18kqw_138";
     const styles$1 = {
       Controls: Controls$1,
       RightAligned: RightAligned$1,
@@ -13296,8 +13296,8 @@ img {
                     ),
                     "aria-hidden": "true",
                     children: [
-                      isChatVisible && /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: styles$1.Spacer }),
-                      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: styles$1.Spacer })
+                      isChatVisible && /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: styles$1.Spacer, style: { fontSize: `${frameFontSize}px` } }),
+                      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: styles$1.Spacer, style: { fontSize: `${frameFontSize}px` } })
                     ]
                   }
                 ) : visibilityToggle,
