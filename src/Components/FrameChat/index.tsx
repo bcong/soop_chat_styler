@@ -123,7 +123,7 @@ const FrameChat = observer((props: Props) => {
     const chatsElem = mainStore.chats.slice(-frameViewCount).map(({ id, username, contentArray, color }) => {
         const background = frameChatBackground ? `rgba(0, 0, 0, ${frameChatOpacity}%)` : '';
         const fontSize = `${frameFontSize}px`;
-        const emoticonSize = `${Math.round(frameFontSize * 1.8)}px`;
+        const emoticonSize = `${frameFontSize}px`;
 
         const userNameElem = (
             <div className={styles.Username}>

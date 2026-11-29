@@ -225,7 +225,7 @@ const OverlayChat = observer((props: Props) => {
     const chatsElem = mainStore.chats.slice(-overlayViewCount).map(({ id, username, contentArray, color }) => {
         const background = overlayChatBackground ? `rgba(0, 0, 0, ${overlayViewOpacity}%)` : '';
         const fontSize = `${overlayFontSize}px`;
-        const emoticonSize = `${Math.round(overlayFontSize * 1.8)}px`;
+        const emoticonSize = `${overlayFontSize}px`;
 
         const userNameElem = (
             <div className={styles.Username}>
