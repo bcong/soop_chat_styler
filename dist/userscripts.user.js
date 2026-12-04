@@ -1,22 +1,23 @@
 // ==UserScript==
-// @name         SOOP (숲) - 채팅 스타일러
-// @namespace    https://github.com/bcong
-// @version      20261130022254
-// @author       비콩
-// @description  새로운 채팅 환경
-// @license      MIT
-// @icon         https://res.sooplive.com/afreeca.ico
-// @downloadURL  https://raw.githubusercontent.com/bcong/soop_chat_styler/master/dist/userscripts.user.js
-// @updateURL    https://raw.githubusercontent.com/bcong/soop_chat_styler/master/dist/userscripts.user.js
-// @match        https://www.sooplive.com/*
-// @match        https://play.sooplive.com/*
-// @connect      sooplive.com
-// @grant        GM_addStyle
-// @grant        GM_getValue
-// @grant        GM_listValues
-// @grant        GM_setValue
-// @grant        unsafeWindow
-// @run-at       document-start
+// @name             SOOP (숲) - 채팅 스타일러
+// @namespace        https://github.com/bcong
+// @version          20261204145816
+// @author           비콩
+// @description      새로운 채팅 환경
+// @license          MIT
+// @icon             https://res.sooplive.com/afreeca.ico
+// @downloadURL      https://raw.githubusercontent.com/bcong/soop_chat_styler/master/dist/userscripts.user.js
+// @updateURL        https://raw.githubusercontent.com/bcong/soop_chat_styler/master/dist/userscripts.user.js
+// @match            https://www.sooplive.com/*
+// @match            https://play.sooplive.com/*
+// @connect          sooplive.com
+// @grant            GM_addStyle
+// @grant            GM_getValue
+// @grant            GM_listValues
+// @grant            GM_setValue
+// @grant            unsafeWindow
+// @run-at           document-start
+// @contributionURL  https://github.com/sponsors/bcong
 // ==/UserScript==
 
 (n=>{if(typeof GM_addStyle=="function"){GM_addStyle(n);return}const _=document.createElement("style");_.textContent=n,document.head.append(_)})(` @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css');
@@ -12914,7 +12915,7 @@ img {
               /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: styles$7.Content, children: /* @__PURE__ */ jsxRuntimeExports.jsx(Setting, {}) }),
               /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: styles$7.Footer, children: [
                 "빌드 버전: ",
-                "20261130022254"
+                "20261204145816"
               ] })
             ]
           }

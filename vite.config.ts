@@ -39,6 +39,7 @@ export default defineConfig(({ mode }) => {
                     grant: ['GM_setValue', 'GM_getValue', 'GM_listValues', 'unsafeWindow'],
                     'run-at': 'document-start',
                     license: 'MIT',
+                    contributionURL: 'https://github.com/sponsors/bcong',
                     downloadURL:
                         'https://raw.githubusercontent.com/bcong/soop_chat_styler/master/dist/userscripts.user.js',
                     updateURL:
